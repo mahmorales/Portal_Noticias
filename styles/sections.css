@@ -21,7 +21,9 @@
     justify-content: flex-end;
     align-items: flex-start;
     padding: 72px 24px 24px;
-    gap: 8px; */
+     */
+
+    gap: 8px;
     background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
   }
 
@@ -31,10 +33,15 @@
 
     padding: 24px;
 
+    &:has(.text-lg){
+      padding: 12px;
+    }
+
     h2 {
       margin-top: 8px;
+      display: flex;
+      align-items: flex-end; 
+      /* garante alinhamento no fundo */
     }
   }
-
-
 }
