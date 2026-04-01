@@ -46,5 +46,5 @@ Este projeto é de uso educacional e segue a licença MIT.
 ## 🙏 Créditos
 
 - **Rocketseat**: Pelo curso e design do Figma
-- **Desenvolvedor**: [Seu Nome] - Projeto pessoal de aprendizado</content>
+- **Desenvolvedor**: [Maisa Morales] - Projeto pessoal de aprendizado</content>
 <parameter name="filePath">d:\Maisa\Full-stack\Projetos\Portal_Noticias\README.md
