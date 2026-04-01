@@ -17,10 +17,10 @@
 
 .text-2xl {
   font: var(--h1);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;   /* força 3 linhas */
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  /* display: -webkit-box; */
+  /* -webkit-line-clamp: 3;   força 3 linhas */
+  /* -webkit-box-orient: vertical;
+  overflow: hidden; */
 }
 
 .text-xl {
@@ -29,12 +29,24 @@
 
 .text-lg {
   font: var(--h3);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;   /* força 3 linhas */
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  /* display: -webkit-box; */
+  /* -webkit-line-clamp: 3;   força 3 linhas */
+  /* -webkit-box-orient: vertical;
+  overflow: hidden; */
 }
 
 .text-sm {
   font: var(--text-sm);
+}
+
+.text-span {
+  font: var(--text-span) ;
+}
+
+.text-weekly {
+  font: 600 14px/145% var(--font-family);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
