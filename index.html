@@ -40,7 +40,7 @@
   </header>
 
   <main class="grid container">
-    <section id="featured" class="grid grid-flow-col gap-16">
+    <section id="featured" class="grid grid-flow-col gap-16" style="grid-area: featured;">
       <figure class="card">
         <img src="assets/imagens/Image 01.png" alt="">
         
@@ -96,7 +96,7 @@
 
     </section>
 
-    <section id="weekly">
+    <section id="weekly" style="grid-area: weekly;">
       <header class="grid grid-flow-col">
         <h3 class="text-span">Mais lidas da semana</h3>
         <a href="#" class="grid grid-flow-col">
@@ -141,14 +141,15 @@
 
     </section>
 
-    <div class="grid grid-flow-col">
-      <section id="ai">
+      <section id="ai" style="grid-area: ai;">
 
         <header class="grid grid-flow-col">
           <h3 class="text-span">Destaques de Inteligência Artificial</h3>
           <a href="#" class="grid grid-flow-col">
             <strong>Ver tudo</strong>
-            <span></span>
+            <span>
+              <img src="assets/icons/right.svg" alt="seta sem cor">
+            </span>
           </a>
         </header>
 
@@ -221,7 +222,7 @@
 
       </section>
 
-      <div>
+      <aside style="grid-area: aside;">
         <div id="ads">
           <img src="assets/Ads.png" alt="advertisement">
         </div>
@@ -232,7 +233,9 @@
             <h3 class="text-span">Viu isso aqui?</h3>
             <a href="#" class="grid grid-flow-col">
               <strong>Ver tudo</strong>
-              <span></span>
+              <span>
+                <img src="assets/icons/right.svg" alt="seta sem cor">
+              </span>
             </a>
           </header>
 
@@ -297,7 +300,7 @@
             </article> 
           </div>
 
-          <div class="grid grid-flow-col"> 
+          <div class="grid gap-32"> 
             <article class="grid grid-flow-col gap-16">
               <div>
                 <img src="assets/imagens/Image 18.png" alt="">
@@ -313,9 +316,7 @@
 
 
         </section>
-      </div>
-
-    </div>
+      </aside>
 
   </main>
 
