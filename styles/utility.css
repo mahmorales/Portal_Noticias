@@ -15,6 +15,10 @@
   gap: 16px;
 }
 
+.gap-32 {
+  gap: 32px;
+}
+
 .text-2xl {
   font: var(--h1);
   /* display: -webkit-box; */
@@ -47,6 +51,13 @@
   font: 600 14px/145% var(--font-family);
   display: -webkit-box;
   -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.text-ai {
+  font: var(--text-sm);
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }

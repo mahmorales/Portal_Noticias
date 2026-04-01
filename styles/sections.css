@@ -103,3 +103,21 @@ section header {
 
 }
 
+#ai {
+  gap: 32px;
+
+  img {
+    height: 176px;
+      
+  }
+
+}
+
+#ads {
+
+  img {
+    height: 72px;
+  }
+
+}
+
